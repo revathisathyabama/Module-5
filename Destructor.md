@@ -42,5 +42,5 @@ del obj
 <img width="280" height="127" alt="Screenshot 2026-12-19 223518" src="https://github.com/user-attachments/assets/33ee30f5-ab92-41b8-8af1-f7bfebfa8c94" />
 
 ## Result
-<img width="280" height="127" alt="Screenshot 2026-12-19 223518" src="https://github.com/user-attachments/assets/cbbaebae-e023-4286-8e97-bea9d5852e2a" />
+Thus, the Python program demonstrating the use of a destructor was executed successfully.
 
